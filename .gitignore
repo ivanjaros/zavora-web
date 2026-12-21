@@ -1,0 +1,17 @@
+/**/.*
+/**/.*/
+!/.gitignore
+**.idea
+**.vscode
+*.crt
+*.key
+*.exe
+*.bin
+*.log
+*.yaml
+*.yml
+*.toml
+*.txt
+*.json
+*.config
+*.cfg
